@@ -1,0 +1,4 @@
+Model,Test Accuracy,Test Loss,Timestamp,adenocarcinoma_recall,adenocarcinoma_precision,adenocarcinoma_f1,large_cell_carcinoma_recall,large_cell_carcinoma_precision,large_cell_carcinoma_f1,normal_recall,normal_precision,normal_f1,squamous_cell_carcinoma_recall,squamous_cell_carcinoma_precision,squamous_cell_carcinoma_f1
+RESNET50,61.90%,0.8657,2026-05-03 17:39:55,38.33%,65.71%,48.42%,47.06%,63.16%,53.93%,98.15%,98.15%,98.15%,85.56%,50.33%,63.37%
+DENSENET121,48.25%,1.0056,2026-05-03 17:39:55,59.17%,51.82%,55.25%,1.96%,12.50%,3.39%,100.00%,100.00%,100.00%,55.56%,43.10%,48.54%
+EFFICIENTNET,72.38%,0.7252,2026-05-03 17:39:55,84.17%,62.73%,71.89%,66.67%,56.67%,61.26%,98.15%,100.00%,99.07%,42.22%,92.68%,58.02%

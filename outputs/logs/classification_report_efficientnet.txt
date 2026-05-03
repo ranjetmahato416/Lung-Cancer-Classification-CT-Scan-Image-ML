@@ -1,0 +1,15 @@
+LUNG CANCER CT — EFFICIENTNET RESULTS
+=======================================================
+Test Loss     : 0.7252
+Test Accuracy : 72.38%
+
+                         precision    recall  f1-score   support
+
+         adenocarcinoma     0.6273    0.8417    0.7189       120
+   large.cell.carcinoma     0.5667    0.6667    0.6126        51
+                 normal     1.0000    0.9815    0.9907        54
+squamous.cell.carcinoma     0.9268    0.4222    0.5802        90
+
+               accuracy                         0.7175       315
+              macro avg     0.7802    0.7280    0.7256       315
+           weighted avg     0.7670    0.7175    0.7086       315

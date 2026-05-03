@@ -1,0 +1,15 @@
+LUNG CANCER CT — DENSENET121 RESULTS
+=======================================================
+Test Loss     : 1.0056
+Test Accuracy : 48.25%
+
+                         precision    recall  f1-score   support
+
+         adenocarcinoma     0.5182    0.5917    0.5525       120
+   large.cell.carcinoma     0.1250    0.0196    0.0339        51
+                 normal     1.0000    1.0000    1.0000        54
+squamous.cell.carcinoma     0.4310    0.5556    0.4854        90
+
+               accuracy                         0.5587       315
+              macro avg     0.5186    0.5417    0.5180       315
+           weighted avg     0.5122    0.5587    0.5261       315

@@ -1,0 +1,16 @@
+LUNG CANCER CT SCAN CLASSIFICATION — TEST RESULTS
+=======================================================
+Test Loss     : 1.5393
+Test Accuracy : 48.25%
+
+Classification Report:
+                         precision    recall  f1-score   support
+
+         adenocarcinoma     0.4778    0.8083    0.6006       120
+   large.cell.carcinoma     0.5000    0.0196    0.0377        51
+                 normal     0.4909    1.0000    0.6585        54
+squamous.cell.carcinoma     0.0000    0.0000    0.0000        90
+
+               accuracy                         0.4825       315
+              macro avg     0.3672    0.4570    0.3242       315
+           weighted avg     0.3471    0.4825    0.3478       315

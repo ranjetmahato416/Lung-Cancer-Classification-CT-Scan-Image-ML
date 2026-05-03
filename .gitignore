@@ -1,0 +1,28 @@
+# Virtual environments
+new_env/
+venv/
+env/
+tf-env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data / models
+dataset/
+data/
+*.h5
+*.pt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints
+outputs/checkpoints/
+*.keras
+*.h5
